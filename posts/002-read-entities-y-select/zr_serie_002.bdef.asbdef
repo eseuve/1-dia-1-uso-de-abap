@@ -1,0 +1,20 @@
+managed implementation in class zbp_r_serie_002 unique;
+strict ( 2 );
+
+define behavior for ZR_SERIE_002 alias Cita
+persistent table zserie_002
+lock master
+authorization master ( global )
+{
+  create;
+  update;
+  delete;
+
+  field ( mandatory : create, readonly : update ) Id;
+
+  mapping for zserie_002
+  {
+    Id   = id;
+    Sala = sala;
+  }
+}

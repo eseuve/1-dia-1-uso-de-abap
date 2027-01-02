@@ -16,6 +16,7 @@ Una carpeta por post dentro de `posts`, con el código, las pruebas y una nota b
 | Post | Tema | Área | Probado en |
 |---|---|---|---|
 | 1 | [Un test que falla si vuelve el SELECT dentro del LOOP](posts/001-test-select-en-loop) | ABAP Unit | S/4HANA 2025 (ABAP Cloud) y 7.50 |
+| 2 | [READ ENTITIES y SELECT antes del COMMIT](posts/002-read-entities-y-select) | RAP | S/4HANA 2025 (ABAP Cloud) |
 
 ## ¿Has encontrado un fallo?
 

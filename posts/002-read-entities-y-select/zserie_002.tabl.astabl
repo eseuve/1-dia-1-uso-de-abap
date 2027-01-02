@@ -1,0 +1,12 @@
+@EndUserText.label : 'Serie 002 citas inventadas'
+@AbapCatalog.enhancement.category : #NOT_EXTENSIBLE
+@AbapCatalog.tableCategory : #TRANSPARENT
+@AbapCatalog.deliveryClass : #A
+@AbapCatalog.dataMaintenance : #RESTRICTED
+define table zserie_002 {
+
+  key client : abap.clnt not null;
+  key id     : abap.char(10) not null;
+  sala       : abap.char(10);
+
+}
